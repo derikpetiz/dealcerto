@@ -226,6 +226,9 @@ section{position:relative;z-index:1}
 .prod .pr-row{margin-bottom:10px}
 .prod h3{font-size:19px;margin-bottom:auto;padding-bottom:18px}
 .prod-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:14px;padding-top:14px;border-top:1px dashed var(--line-strong)}
+.prod-trust{font-size:13.5px;color:var(--ink-2);margin-bottom:12px}
+.prod-trust:empty{display:none}
+   
 .store{font-size:13px;color:var(--ink-3);text-align:right;line-height:1.35}
 .store b{color:var(--ink);font-weight:650}
 .prod-acts{display:grid;grid-template-columns:1fr auto;gap:8px}
@@ -694,39 +697,39 @@ const ACHADOS = [
   { n:"001", cat:"Beleza",     icone:"gota",
     problema:"Cabelo ressecado, sem brilho e cheio de frizz",
     nome:"Kit 2 Óleos Extraordinário Elseve 100 ml",
-    preco:"69,90", loja:"Shopee", link:"https://s.shopee.com.br/80Eplf3SpD", video:"videos/video-06-elseve-kit-v2.mp4", foto:"images/elseve-kit.jpg", conferido:"08/12/2026" },
+    preco:"69,90", loja:"Shopee", vendedor:"L'Oréal Paris", avaliacao:"5,0 (25 mil)", vendidos:"50 mil+", oficial:true, link:"https://s.shopee.com.br/80Eplf3SpD", video:"videos/video-06-elseve-kit-v2.mp4", foto:"images/elseve-kit.jpg", conferido:"08/12/2026" },
   { n:"002", cat:"Beleza",     icone:"gota",
     problema:"Cabelo com frizz que não obedece nada",
     nome:"Óleo Finalizador Elseve Óleo Extraordinário 100 ml",
-    preco:"36,90", loja:"Shopee", link:"https://s.shopee.com.br/8AYFy1SMM3", video:"videos/video-07-elseve-finalizador-v2.mp4", foto:"images/elseve-finalizador.jpg", conferido:"08/12/2026" },
+    preco:"36,90", loja:"Shopee", vendedor:"L'Oréal Paris", avaliacao:"4,9 (38 mil)", vendidos:"80 mil+", oficial:true, link:"https://s.shopee.com.br/8AYFy1SMM3", video:"videos/video-07-elseve-finalizador-v2.mp4", foto:"images/elseve-finalizador.jpg", conferido:"08/12/2026" },
   { n:"003", cat:"Tecnologia", icone:"celular",
     problema:"Celular travando, sem memória e com bateria morrendo no meio do dia",
     nome:"Samsung Galaxy A17 256 GB",
-    preco:"1.349,10", loja:"Mercado Livre", link:"https://meli.la/1M2482P", video:"videos/video-08-galaxy-a17-v2.mp4", foto:"images/galaxy-a17.jpg", conferido:"09/12/2026" },
+    preco:"1.349,10", loja:"Mercado Livre", vendedor:"Samsung", avaliacao:"4,9 (125.804)", vendidos:"100 mil+", oficial:true, link:"https://meli.la/1M2482P", video:"videos/video-08-galaxy-a17-v2.mp4", foto:"images/galaxy-a17.jpg", conferido:"09/12/2026" },
   { n:"004", cat:"Casa",       icone:"aspirador",
     problema:"Pó no chão, pelo de cachorro e água espalhada",
     nome:"Aspirador de Pó e Água WAP GTW 10 1400 W",
-    preco:"319,00", loja:"Mercado Livre", link:"https://meli.la/2KvWpcG", video:"videos/video-09-wap-gtw10-v2.mp4", foto:"images/wap-gtw10.jpg", conferido:"08/12/2026" },
+    preco:"319,00", loja:"Mercado Livre", vendedor:"Domus", avaliacao:"4,8", vendidos:"100+", oficial:true, link:"https://meli.la/2KvWpcG", video:"videos/video-09-wap-gtw10-v2.mp4", foto:"images/wap-gtw10.jpg", conferido:"08/12/2026" },
   { n:"005", cat:"Ferramentas", icone:"furadeira",
     problema:"Montar móvel com chave de fenda cansa",
     nome:"Parafusadeira/Furadeira de Impacto The Black Tools TB-21PX 21 V",
-    preco:"149,90", loja:"Mercado Livre", link:"https://meli.la/1HxfAXi", video:"videos/video-10-parafusadeira-tb21px.mp4", foto:"images/parafusadeira-tb21px.jpg", conferido:"07/12/2026" },
+    preco:"149,90", loja:"Mercado Livre", vendedor:"The Black Tools", avaliacao:"4,8", vendidos:"", oficial:true, link:"https://meli.la/1HxfAXi", video:"videos/video-10-parafusadeira-tb21px.mp4", foto:"images/parafusadeira-tb21px.jpg", conferido:"07/12/2026" },
   { n:"006", cat:"Tecnologia", icone:"bateria",
     problema:"Celular descarregando no meio do dia fora de casa",
     nome:"Mini power bank 10.000 mAh — USB-C e Lightning",
-    preco:"31,99", loja:"Shopee", link:"https://s.shopee.com.br/8VB68dlo69", video:"videos/video-04-powerbank-v2.mp4", foto:"images/powerbank.jpg", conferido:"08/12/2026" },
+    preco:"31,99", loja:"Shopee", vendedor:"XQW", avaliacao:"4,6 (13,3 mil)", vendidos:"20 mil+", oficial:false, link:"https://s.shopee.com.br/8VB68dlo69", video:"videos/video-04-powerbank-v2.mp4", foto:"images/powerbank.jpg", conferido:"08/12/2026" },
   { n:"007", cat:"Games",       icone:"controle",
     problema:"Esperando o GTA VI há anos e sem saber onde garantir o seu",
     nome:"Grand Theft Auto VI — PlayStation 5",
-    preco:"418,41", loja:"Mercado Livre", link:"https://meli.la/1jYFJu1", video:"videos/video-11-gta-vi-v2.mp4", foto:"images/gta-vi.jpg", conferido:"08/12/2026" },
+    preco:"418,41", loja:"Mercado Livre", vendedor:"Rockstar", avaliacao:"", vendidos:"", oficial:true, link:"https://meli.la/1jYFJu1", video:"videos/video-11-gta-vi-v2.mp4", foto:"images/gta-vi.jpg", conferido:"08/12/2026" },
   { n:"008", cat:"Casa",       icone:"caixa",
     problema:"Lençol áspero que desbota na lavagem",
     nome:"Kit Jogo de Lençol Percal 400 Fios 4 Peças",
-    preco:"78,90", loja:"Shopee", link:"https://s.shopee.com.br/8AYFy2nxDu", video:"videos/video-12-lencol-percal-v2.mp4", foto:"images/lencol-percal.jpg", conferido:"09/12/2026" },
+    preco:"78,90", loja:"Shopee", vendedor:"Linha Fina Enxovais", avaliacao:"4,9 (13,1 mil)", vendidos:"20 mil+", oficial:false, link:"https://s.shopee.com.br/8AYFy2nxDu", video:"videos/video-12-lencol-percal-v2.mp4", foto:"images/lencol-percal.jpg", conferido:"09/12/2026" },
   { n:"009", cat:"Tecnologia", icone:"celular",
     problema:"Chegar em casa de mãos ocupadas e precisar acender a luz",
     nome:"Echo Dot 5ª Geração com Alexa — Azul",
-    preco:"418,82", loja:"Shopee", link:"https://s.shopee.com.br/1CY1CQVec", video:"videos/video-05-echo-dot-v5.mp4", foto:"images/echo-dot.jpg", conferido:"09/12/2026" },
+    preco:"418,82", loja:"Shopee", vendedor:"Magalu", avaliacao:"5,0 (69)", vendidos:"343", oficial:true, link:"https://s.shopee.com.br/1CY1CQVec", video:"videos/video-05-echo-dot-v5.mp4", foto:"images/echo-dot.jpg", conferido:"09/12/2026" },
 ];
 
 const CHECKLIST = [
@@ -755,6 +758,7 @@ const ARROW = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
 const PLAY = `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>`;
 const ticket = p => `<span class="ticket"><small>R$</small>&nbsp;${esc(p)}</span>`;
 const media = a => a.foto ? `<img src="${esc(a.foto)}" alt="${esc(a.nome)}" loading="lazy">` : (ICONS[a.icone]||ICONS.gota);
+const trustLine = a => { const parts=[]; if(a.vendedor) parts.push(a.vendedor); if(a.avaliacao) parts.push("★ "+a.avaliacao); if(a.vendidos) parts.push(a.vendidos+" vendidos"); if(a.oficial) parts.push("Loja oficial"); return parts.join(" · "); };
 
 /* Config → página */
 $$(".js-company").forEach(e=>e.textContent=CONFIG.empresa);
@@ -799,6 +803,7 @@ function renderGrid(){
       </div>
       <div class="pr-row"><span class="pr-k">Problema</span><span class="pr-v" style="font-size:15px;color:var(--ink-2)">${esc(a.problema)}</span></div>
       <h3>${esc(a.nome)}</h3>
+      <div class="prod-trust">${trustLine(a)}</div>
       <div class="prod-meta">${ticket(a.preco)}<span class="store">na <b>${esc(a.loja)}</b><br>conferido em ${esc(a.conferido)}</span></div>
       <div class="prod-acts">
         <a class="btn" href="${esc(a.link)}" target="_blank" rel="sponsored noopener">Ver na ${esc(a.loja)} ${ARROW}</a>
